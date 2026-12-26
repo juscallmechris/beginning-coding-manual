@@ -1,111 +1,112 @@
-# Beginning Coding in HTML, CSS, and JavaScript
+# Master curriculum
 
-72 chapters; target: one complete chapter per day.
+72 chapters · One complete chapter per day.
 
-## Part 1 — Foundations
+### Part 1: Foundations of Coding
 
-NaN. What Is Coding?
-NaN. How Computers Understand Instructions
-NaN. Programming and Markup Languages
-NaN. How the Internet Works
-NaN. How Browsers Render Websites
-NaN. Setting Up Your Coding Environment
+- [x] 1. What is coding?
+- [ ] 2. How computers understand instructions
+- [ ] 3. Programming and markup languages
+- [ ] 4. How the internet works
+- [ ] 5. How browsers render websites
+- [ ] 6. Setting up your coding environment
 
-## Part 2 — HTML
+### Part 2: HTML — Website Structure
 
-NaN. Syntax and Document Structure
-NaN. Elements, Tags, and Attributes
-NaN. Text, Headings, and Formatting
-NaN. Links, Navigation, and File Paths
-NaN. Images, Audio, and Video
-NaN. Lists, Tables, and Semantic HTML
-NaN. Forms and Input
-NaN. Accessibility and Metadata
+- [ ] 7. HTML syntax and document structure
+- [ ] 8. Elements, tags and attributes
+- [ ] 9. Text, headings and formatting
+- [ ] 10. Links, navigation and file paths
+- [ ] 11. Images, audio and video
+- [ ] 12. Lists, tables and semantic HTML
+- [ ] 13. Forms and input elements
+- [ ] 14. HTML accessibility and metadata
 
-## Part 3 — CSS
+### Part 3: CSS — Visual Design
 
-NaN. Syntax and Selectors
-NaN. Cascade, Specificity, and Inheritance
-NaN. Colors, Gradients, and Backgrounds
-NaN. Typography and Fonts
-NaN. Units and Measurements
-NaN. Box Model
-NaN. Display and Positioning
-NaN. Borders, Shadows, and Visual Effects
+- [ ] 15. CSS syntax and selectors
+- [ ] 16. Cascade, specificity and inheritance
+- [ ] 17. Colors, gradients and backgrounds
+- [ ] 18. Typography and fonts
+- [ ] 19. Units and measurements
+- [ ] 20. The CSS box model
+- [ ] 21. Display and positioning
+- [ ] 22. Borders, shadows and visual effects
 
-## Part 4 — Layouts
+### Part 4: Layouts and Responsive Design
 
-NaN. Flexbox
-NaN. Grid
-NaN. Responsive Design
-NaN. Media and Container Queries
-NaN. Transitions and Transforms
-NaN. Animations
-NaN. Variables and Design Systems
+- [ ] 23. Flexbox
+- [ ] 24. CSS Grid
+- [ ] 25. Responsive web design
+- [ ] 26. Media and container queries
+- [ ] 27. Transitions and transformations
+- [ ] 28. CSS animations
+- [ ] 29. CSS variables and design systems
 
-## Part 5 — JavaScript Fundamentals
+### Part 5: JavaScript Fundamentals
 
-NaN. Syntax and Statements
-NaN. Variables and Constants
-NaN. Data Types and Conversion
-NaN. Operators and Expressions
-NaN. Conditionals
-NaN. Loops
-NaN. Functions and Scope
-NaN. Arrays and Methods
-NaN. Objects and Methods
+- [ ] 30. JavaScript syntax and statements
+- [ ] 31. Variables and constants
+- [ ] 32. Data types and type conversion
+- [ ] 33. Operators and expressions
+- [ ] 34. Conditional statements
+- [ ] 35. Loops and iteration
+- [ ] 36. Functions and scope
+- [ ] 37. Arrays and array methods
+- [ ] 38. Objects and object methods
 
-## Part 6 — Interactive Development
+### Part 6: Interactive Web Development
 
-NaN. DOM
-NaN. Selecting and Modifying Elements
-NaN. Events and Listeners
-NaN. Forms and Validation
-NaN. Dynamic Content
-NaN. Browser Storage
+- [ ] 39. The DOM
+- [ ] 40. Selecting and modifying elements
+- [ ] 41. Events and event listeners
+- [ ] 42. Forms and validation
+- [ ] 43. Dynamic content generation
+- [ ] 44. Browser storage and saved preferences
 
-## Part 7 — Advanced JavaScript
+### Part 7: Advanced JavaScript
 
-NaN. Modern Syntax
-NaN. Closures and Execution Context
-NaN. Classes and Prototypes
-NaN. Modules
-NaN. Promises and Async
-NaN. Error Handling and Debugging
+- [ ] 45. Modern JavaScript syntax
+- [ ] 46. Closures and execution context
+- [ ] 47. Classes and prototypes
+- [ ] 48. Modules and code organization
+- [ ] 49. Promises and asynchronous programming
+- [ ] 50. Error handling and debugging
 
-## Part 8 — APIs and Data
+### Part 8: APIs and Data
 
-NaN. JSON
-NaN. HTTP
-NaN. REST and Fetch
-NaN. External Services
-NaN. Authentication
+- [ ] 51. JSON and data structures
+- [ ] 52. HTTP requests and responses
+- [ ] 53. REST APIs and Fetch
+- [ ] 54. Working with external services
+- [ ] 55. Authentication and authorization
 
-## Part 9 — Development Tools
+### Part 9: Professional Development Tools
 
-NaN. VS Code
-NaN. Terminal
-NaN. Git
-NaN. GitHub
-NaN. Node.js, npm, and Build Tools
+- [ ] 56. Visual Studio Code
+- [ ] 57. Terminal and command-line tools
+- [ ] 58. Git version control
+- [ ] 59. GitHub and collaboration
+- [ ] 60. Node.js, npm and build tools
 
-## Part 10 — Quality and Deployment
+### Part 10: Website Quality and Deployment
 
-NaN. Accessibility
-NaN. SEO
-NaN. Performance
-NaN. Testing and Compatibility
-NaN. Security
-NaN. Hosting, Domains, and Deployment
+- [ ] 61. Web accessibility
+- [ ] 62. Search engine optimization
+- [ ] 63. Performance optimization
+- [ ] 64. Testing and browser compatibility
+- [ ] 65. Web security fundamentals
+- [ ] 66. Hosting, domains and deployment
 
-## Part 11 — Modern Apps
+### Part 11: Modern Web Applications
 
-NaN. Architecture
-NaN. Frameworks
-NaN. Progressive Web Apps and Offline Support
+- [ ] 67. JavaScript application architecture
+- [ ] 68. Introduction to frameworks and libraries
+- [ ] 69. Progressive web apps and offline functionality
 
-## Part 12 — Projects
+### Part 12: Practical Projects and Mastery
 
-NaN. Beginner Projects
-NaN. Intermediate Projects
-NaN. Capstone and Portfolio
+- [ ] 70. Beginner website projects
+- [ ] 71. Intermediate interactive applications
+- [ ] 72. Advanced capstone projects and professional portfolio
+

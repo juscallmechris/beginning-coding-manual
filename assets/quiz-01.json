@@ -1,0 +1,12 @@
+[
+{"q":"What is computational thinking?","a":["A programming language","A structured approach to problem-solving","A CSS property","A hardware component"],"correct":1,"why":"It organizes problems into logical, manageable steps."},
+{"q":"What breaks a large problem into smaller problems?","a":["Iteration","Decomposition","Selection","Compilation"],"correct":1,"why":"Decomposition divides a problem into manageable components."},
+{"q":"What is pseudocode?","a":["Executable JavaScript","An informal description of logic","An HTML tag","A stylesheet"],"correct":1,"why":"Pseudocode plans logic without formal executable syntax."},
+{"q":"Which flowchart shape usually represents a decision?","a":["Rectangle","Oval","Arrow","Diamond"],"correct":3,"why":"A diamond indicates a conditional branch."},
+{"q":"What are the three fundamental control structures?","a":["HTML, CSS, JS","Sequence, selection, iteration","Input, output, storage","Variables, strings, objects"],"correct":1,"why":"These describe ordering, branching and repetition."},
+{"q":"Code runs but gives the wrong result. What kind of error is it?","a":["Logic error","Syntax error","Network error","Markup error"],"correct":0,"why":"A logic error produces unintended behavior without necessarily throwing an error."},
+{"q":"What does Number('25') produce?","a":["The string '25'","The number 25","0","An element"],"correct":1,"why":"Number converts compatible text to a numeric value."},
+{"q":"Why associate a label with an input?","a":["To reduce bandwidth","To prevent all bugs","To improve accessibility","To replace CSS"],"correct":2,"why":"Labels identify controls to people and assistive technology."},
+{"q":"What does event.preventDefault() do in the calculator?","a":["Deletes the form","Stops default form submission","Disables events","Clears history"],"correct":1,"why":"JavaScript can calculate without navigating away."},
+{"q":"What should you do before writing a complex application?","a":["Memorize every language","Ignore requirements","Write everything at once","Plan and decompose the problem"],"correct":3,"why":"Planning and decomposition make implementation and testing easier."}
+]
